@@ -1,5 +1,7 @@
 # Sector Map Studio V0.2
 
+ChatGPT提供技术支持，本文档由AI编写
+
 在 QGIS Python Console 执行（先完全退出旧 QGIS 窗口并重新启动）：
 
 ```python
